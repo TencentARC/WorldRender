@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+*.egg-info/
+build/
+dist/
+*.pyc
+.ruff_cache/
+/outputs/
+/weights/
+/data/
+/results/
+/out/
+.pytest_cache/
+/.labtasker/
+/demos/
+*.safetensors
+!worldrender/silence.safetensors
