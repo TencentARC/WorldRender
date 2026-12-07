@@ -4,7 +4,7 @@
   <p><strong>Chaofan Luo<sup>*</sup>, Zihao Yang<sup>*</sup>, Wangbo Yu<sup>†</sup>, Wenbo Hu<sup>‡</sup>, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang<sup>†</sup>, Ying Shan, Yanyong Zhang</strong></p>
   <p><sub><sup>*</sup>Equal contribution &nbsp;&middot;&nbsp; <sup>†</sup>Corresponding authors &nbsp;&middot;&nbsp; <sup>‡</sup>Project lead</sub></p>
   <p>
-    <img src="https://img.shields.io/badge/Project%20Page-Soon-lightgrey" alt="Project Page — coming soon">
+    <a href="https://luocfprime.github.io/WorldRender/"><img src="https://img.shields.io/badge/Project%20Page-WorldRender-blue" alt="WorldRender Project Page"></a>
     <img src="https://img.shields.io/badge/arXiv-Soon-lightgrey" alt="arXiv — coming soon">
     <a href="https://huggingface.co/TencentARC/WorldRender"><img src="https://img.shields.io/badge/Model-Hugging%20Face-ffd21e?logo=huggingface&logoColor=ffd21e" alt="Model Weights on Hugging Face"></a>
     <a href="https://huggingface.co/datasets/abc235/WorldRender-bench"><img src="https://img.shields.io/badge/Benchmark-Hugging%20Face-ffd21e?logo=huggingface&logoColor=ffd21e" alt="Benchmark Dataset on Hugging Face"></a>
@@ -12,7 +12,11 @@
   </p>
 </div>
 
-<!-- Demo video placeholder: embed the demo video here. -->
+<p align="center">
+  <a href="https://luocfprime.github.io/WorldRender/" target="_blank" rel="noopener noreferrer">
+    <img src="assets/worldrender-teaser-play.webp" alt="Watch the WorldRender teaser on the project page" width="720">
+  </a>
+</p>
 
 WorldRender pairs proxy-conditioned video generation with a memory benchmark
 for camera trajectories that revisit earlier views. The renderer traces those
@@ -23,7 +27,9 @@ recover the appearance of the scene.
 
 - [x] Release inference code and the Memory Benchmark evaluation suite.
 - [x] Release the proxy-control LoRA weights and demo inputs.
-- [ ] Release the full training dataset on ModelScope, project page, and paper.
+- [x] Launch the [project page](https://luocfprime.github.io/WorldRender/).
+- [ ] Release the paper.
+- [ ] Release the full training dataset on ModelScope.
 
 ## Quick start
 
