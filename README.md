@@ -5,7 +5,7 @@
   <p><sub><sup>*</sup>Equal contribution &nbsp;&middot;&nbsp; <sup>†</sup>Corresponding authors &nbsp;&middot;&nbsp; <sup>‡</sup>Project lead</sub></p>
   <p>
     <a href="https://luocfprime.github.io/WorldRender/"><img src="https://img.shields.io/badge/Project%20Page-WorldRender-blue" alt="WorldRender Project Page"></a>
-    <img src="https://img.shields.io/badge/arXiv-Soon-lightgrey" alt="arXiv — coming soon">
+    <a href="https://arxiv.org/abs/2612.11702"><img src="https://img.shields.io/badge/arXiv-2612.11702-b31b1b" alt="arXiv: 2612.11702"></a>
     <a href="https://huggingface.co/TencentARC/WorldRender"><img src="https://img.shields.io/badge/Model-Hugging%20Face-ffd21e?logo=huggingface&logoColor=ffd21e" alt="Model Weights on Hugging Face"></a>
     <a href="https://huggingface.co/datasets/abc235/WorldRender-bench"><img src="https://img.shields.io/badge/Benchmark-Hugging%20Face-ffd21e?logo=huggingface&logoColor=ffd21e" alt="Benchmark Dataset on Hugging Face"></a>
     <a href="https://modelscope.cn/organization/TencentARC"><img src="https://img.shields.io/badge/Dataset-ModelScope%20(Soon)-lightgrey" alt="ModelScope Dataset — coming soon"></a>
@@ -28,7 +28,7 @@ recover the appearance of the scene.
 - [x] Release inference code and the Memory Benchmark evaluation suite.
 - [x] Release the proxy-control LoRA weights and demo inputs.
 - [x] Launch the [project page](https://luocfprime.github.io/WorldRender/).
-- [ ] Release the paper.
+- [x] Release the [paper](https://arxiv.org/abs/2612.11702).
 - [ ] Release the full training dataset on ModelScope.
 
 ## Quick start
@@ -104,15 +104,19 @@ To reproduce the WorldRender reference scores, see [generating benchmark submiss
 @misc{luo2026worldrender,
   title = {{WorldRender}: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling},
   author = {Luo, Chaofan and Yang, Zihao and Yu, Wangbo and Hu, Wenbo and Li, Xiao-Lei and Wang, Yiran and Zhong, Zhihang and Zhang, Shaofeng and Shan, Ying and Zhang, Yanyong},
-  year = {2026}
+  year = {2026},
+  eprint = {2612.11702},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.11702}
 }
 ```
 
 ## Acknowledgments and license
 
-WorldRender builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer).
+WorldRender builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer). See [NOTICE](NOTICE) for attribution.
 
-- Code, scripts, demos, and benchmark tooling in this repository are licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for upstream attribution.
-- The WorldRender proxy-control LoRA is a Model Derivative under the [MiniMax H3 Community License Agreement](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE).
-- The [Memory Benchmark dataset](https://huggingface.co/datasets/abc235/WorldRender-bench) follows its [dataset license](https://huggingface.co/datasets/abc235/WorldRender-bench/blob/main/LICENSE).
-- The full training dataset will be released through [TencentARC on ModelScope](https://modelscope.cn/organization/TencentARC) under the WorldRender Dataset License.
+- Code, demos, and tools: [Apache 2.0](LICENSE).
+- WorldRender LoRA: Model Derivative under the [MiniMax H3 Community License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE).
+- Memory Benchmark data: [dataset license](https://huggingface.co/datasets/abc235/WorldRender-bench/blob/main/LICENSE).
+- Full training data: coming to [ModelScope](https://modelscope.cn/organization/TencentARC) under the WorldRender Dataset License.

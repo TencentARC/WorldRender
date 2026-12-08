@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use WorldRender, please cite the paper below."
+title: "WorldRender"
+authors:
+  - family-names: Luo
+    given-names: Chaofan
+  - family-names: Yang
+    given-names: Zihao
+  - family-names: Yu
+    given-names: Wangbo
+  - family-names: Hu
+    given-names: Wenbo
+  - family-names: Li
+    given-names: Xiao-Lei
+  - family-names: Wang
+    given-names: Yiran
+  - family-names: Zhong
+    given-names: Zhihang
+  - family-names: Zhang
+    given-names: Shaofeng
+  - family-names: Shan
+    given-names: Ying
+  - family-names: Zhang
+    given-names: Yanyong
+repository-code: "https://github.com/TencentARC/WorldRender"
+url: "https://luocfprime.github.io/WorldRender/"
+preferred-citation:
+  type: article
+  title: "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling"
+  authors:
+    - family-names: Luo
+      given-names: Chaofan
+    - family-names: Yang
+      given-names: Zihao
+    - family-names: Yu
+      given-names: Wangbo
+    - family-names: Hu
+      given-names: Wenbo
+    - family-names: Li
+      given-names: Xiao-Lei
+    - family-names: Wang
+      given-names: Yiran
+    - family-names: Zhong
+      given-names: Zhihang
+    - family-names: Zhang
+      given-names: Shaofeng
+    - family-names: Shan
+      given-names: Ying
+    - family-names: Zhang
+      given-names: Yanyong
+  year: 2026
+  journal: arXiv
+  doi: "10.48550/arXiv.2612.11702"
+  url: "https://arxiv.org/abs/2612.11702"

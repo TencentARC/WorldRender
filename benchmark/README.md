@@ -120,7 +120,11 @@ video quality and proxy alignment metrics use separate evaluation code.
 @misc{luo2026worldrender,
   title = {{WorldRender}: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling},
   author = {Luo, Chaofan and Yang, Zihao and Yu, Wangbo and Hu, Wenbo and Li, Xiao-Lei and Wang, Yiran and Zhong, Zhihang and Zhang, Shaofeng and Shan, Ying and Zhang, Yanyong},
-  year = {2026}
+  year = {2026},
+  eprint = {2612.11702},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.11702}
 }
 ```
 
