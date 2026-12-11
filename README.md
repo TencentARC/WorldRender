@@ -8,7 +8,7 @@
     <a href="https://arxiv.org/abs/2612.11702"><img src="https://img.shields.io/badge/arXiv-2612.11702-b31b1b" alt="arXiv: 2612.11702"></a>
     <a href="https://huggingface.co/TencentARC/WorldRender"><img src="https://img.shields.io/badge/Model-Hugging%20Face-ffd21e?logo=huggingface&logoColor=ffd21e" alt="Model Weights on Hugging Face"></a>
     <a href="https://huggingface.co/datasets/abc235/WorldRender-bench"><img src="https://img.shields.io/badge/Benchmark-Hugging%20Face-ffd21e?logo=huggingface&logoColor=ffd21e" alt="Benchmark Dataset on Hugging Face"></a>
-    <a href="https://modelscope.cn/organization/TencentARC"><img src="https://img.shields.io/badge/Dataset-ModelScope%20(Soon)-lightgrey" alt="ModelScope Dataset — coming soon"></a>
+    <a href="https://www.modelscope.cn/datasets/WorldRender-team/WorldRender"><img src="https://img.shields.io/badge/Main%20Dataset-ModelScope-624aff" alt="WorldRender main training dataset on ModelScope"></a>
   </p>
 </div>
 
@@ -29,7 +29,13 @@ recover the appearance of the scene.
 - [x] Release the proxy-control LoRA weights and demo inputs.
 - [x] Launch the [project page](https://luocfprime.github.io/WorldRender/).
 - [x] Release the [paper](https://arxiv.org/abs/2612.11702).
-- [ ] Release the full training dataset on ModelScope.
+- [x] Release the main training dataset on ModelScope.
+- [ ] Release the WorldRender-Aux companion dataset.
+
+## Training data
+
+- **Main dataset** is available on ModelScope. It includes first- and third-person RGB videos, aligned white and colored proxies at three levels of detail, camera parameters, and English captions. [WorldRender on ModelScope](https://www.modelscope.cn/datasets/WorldRender-team/WorldRender)
+- **WorldRender-Aux** is pending release. It will provide first-person depth, surface normals, optical flow, albedo, roughness, and metallic buffers aligned with the main dataset.
 
 ## Quick start
 
@@ -119,4 +125,4 @@ WorldRender builds on [SolarRenderer](https://github.com/Enderfga/SolarRenderer)
 - Code, demos, and tools: [Apache 2.0](LICENSE).
 - WorldRender LoRA: Model Derivative under the [MiniMax H3 Community License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE).
 - Memory Benchmark data: [dataset license](https://huggingface.co/datasets/abc235/WorldRender-bench/blob/main/LICENSE).
-- Full training data: coming to [ModelScope](https://modelscope.cn/organization/TencentARC) under the WorldRender Dataset License.
+- Training data is governed by the WorldRender Dataset License. [ModelScope dataset card](https://www.modelscope.cn/datasets/WorldRender-team/WorldRender)
